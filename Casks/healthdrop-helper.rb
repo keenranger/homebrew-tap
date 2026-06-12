@@ -1,6 +1,6 @@
 cask "healthdrop-helper" do
-  version "1.1.1"
-  sha256 "b3787c062a5a7cc52a5a3b7b306caf8e7b12a89dd5534efddf68c3a03d6f88ae"
+  version "1.2.0"
+  sha256 "7ed5f6d08acd0e5be4a958aca8478dfbb14ce3e940400e9c7913d3c90803b151"
 
   url "https://github.com/keenranger/homebrew-tap/releases/download/healthdrop-helper-v#{version}/HealthDropHelper.dmg"
   name "HealthDrop Helper"
